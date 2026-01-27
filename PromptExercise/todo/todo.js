@@ -13,11 +13,6 @@ while(input !== "quit"){
 console.log("Ok, you quit the app");
 
 
-
-
-
-
-
 function listTodo(){
     console.log("**************")
         todos.forEach(function(todo, i){
